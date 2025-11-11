@@ -1,0 +1,168 @@
+    .nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: goldenrod;
+    padding: 10px;
+    align-content:center ;
+    border-radius: 30px;
+  
+    
+    }
+
+     .nav-links {
+      display:flex ;
+      gap: 10px;
+      font-size: 20px;
+      margin-left:auto ;
+     }
+   .nav-logo img {
+      width: 50px;
+    }
+
+    
+      .hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    align-content:center ;
+    padding:50px ;
+    border-radius: 20px;
+    flex-wrap: wrap;
+    gap: 40px;
+     
+     }
+
+     .hero-image img{
+      width: 100%;
+      height: auto;
+      border-radius: 0px;
+      border: none;
+     }
+    
+    .hero-h1{
+    gap: 80px;
+     
+     }
+    
+      
+     .tag{
+      display: flex ;
+      width: auto;
+      padding: 60px;
+      gap: 80px;
+      border: 70px;
+      background-color: purple;
+      justify-content: center;
+      align-content:center ;
+      border-radius: 20px;
+
+     }
+
+     .tag-image img{
+      width: 100%;
+      height: auto;
+      border-radius: 0px;
+      border: none;
+     }
+      
+     .tag-h1{
+      gap:5px;
+     }
+
+     
+
+     .tag-h2{
+      display:flex;
+      gap:20px; 
+     justify-content: center;
+      align-content:center ;
+      
+    }
+
+    .container-1{
+    background-color: pink;
+    padding: 100px;
+    border-radius: 20px;
+    }
+
+     .tag-h3{
+      gap: 20px;
+      display: flex;
+      display:flex; 
+     justify-content: center;
+     align-content:center ;
+     
+
+
+     }
+    
+     .link{
+      display:flex;
+      gap:20px; 
+     justify-content: center;
+     align-content:center ;
+
+     }
+    
+  .link-h1{
+    display:flex;
+      gap:8px; 
+     justify-content: center;
+      align-content:center ;
+
+  }
+
+    .container{
+      background-color: greenyellow;
+      padding: 100px;
+      border-radius: 20px;
+
+    }
+
+
+    .link-h2{
+     display:flex;
+     justify-content: center;
+      align-content:center ;
+ 
+    }
+    
+.link-h3{
+  display:flex;
+  gap:8px; 
+  justify-content: center;
+  align-content:center ;
+
+}
+
+.container-h2{
+  background-color: aqua;
+  padding: 100px;
+  border-radius: 20px;
+}
+  
+   
+@media(max-width:768px){
+  .hero-image img{
+      width: 60%;
+      height: auto;
+      border-radius: 0px;
+      border: none;
+     }
+
+     .hero-h1{
+      font-size: 22px;
+     }
+
+     .nav-links{
+      display: none;
+     }
+
+     .nav-logo img{
+      width: 50px;
+     }
+  }
+
+  
